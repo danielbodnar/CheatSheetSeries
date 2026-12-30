@@ -1,5 +1,5 @@
 Babel==2.18.0
-certifi==2026.5.20
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2026.5.20/728eb6c6-61ad-47be-a86e-a296016dcb6f/8e2d6836-f1d1-4f65-ab74-91896742d8a8/certifi-2026.5.20-py3-none-any.whl#sha256=7dea07c4f89c8c57873a2ecbee759d443cecaa4f4e076b8db79747607f9d821e
 charset-normalizer==3.4.7
 click==8.4.1
 colorama==0.4.6
